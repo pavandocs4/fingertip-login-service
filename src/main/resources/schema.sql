@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS fingertip;
+CREATE TABLE IF NOT EXISTS user_data (
+    user_id BIGINT PRIMARY KEY AUTO_INCREMENT,
+    first_name VARCHAR(50) NOT NULL UNIQUE,
+    last_name VARCHAR(100),
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(50) NOT NULL UNIQUE,
+    email VARCHAR(100)
+);
